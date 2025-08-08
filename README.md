@@ -120,6 +120,3 @@ Possibilité d'adapter le nom proposé **DensitéPrimes** selon l'inspiration.
 ***
 
 **Bon projet et bonnes explorations mathématiques !**
-
-Citations :
-[1] IMG20250807215718.jpg https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/images/40251661/5dfe00e1-6752-4094-a39b-557a6da6e626/IMG20250807215718.jpg
